@@ -479,7 +479,7 @@ def page_about():
 <h2 class="group-title">🧮 계산 방법</h2><p class="lead">kg 단위로 포장된 거래만 사용해 낙찰가를 포장 중량으로 나눈 뒤 거래량 가중 평균(총 낙찰금액 ÷ 총 중량)으로 kg당 평균 낙찰가를 계산합니다. ‘전 경매일 대비’는 직전 경매일의 평균가와, ‘7경매일 평균 대비’는 그 이전 최대 7경매일 평균과 비교한 값입니다. 가격 순위는 거래량이 3톤 미만인 품목을 제외합니다.</p>
 <h2 class="group-title">🗓️ 갱신과 이력</h2><p class="lead">매일 새벽 전날 경매분을 받아 누적합니다. 원천 API가 약 한 달 치만 제공하므로 이 사이트의 추이는 수집을 시작한 2026년 9월 말부터 쌓이며, 현재 {kd(DAYS[0])}부터 {kd(DAYS[-1])}까지 {len(DAYS)}경매일 자료입니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">낙찰가는 품질·등급·규격·산지에 따라 크게 달라지며 평균은 구성 변화의 영향을 받습니다. 소매가·마트 가격과 다르고 투자·구매 판단의 근거가 될 수 없습니다. 휴장일에는 새 자료가 없습니다.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "데이터 설명 — 출처와 계산 방법", "우아도매시장 데이터 출처(공영도매시장 실시간 경매정보)와 kg당 낙찰가 계산 방법, 한계.", body, None, [("홈", "/"), ("데이터 설명", "/about/")]), "0.5")
 def page_privacy():
@@ -488,7 +488,7 @@ def page_privacy():
 <h3>수집하는 정보</h3><p class="lead">이 사이트는 회원가입이 없으며 이름·연락처 등 개인정보를 수집하지 않습니다. 방문 통계를 위해 Google Analytics가 쿠키로 익명 이용 정보를 수집합니다.</p>
 <h3>광고</h3><p class="lead">Google AdSense가 쿠키를 사용해 광고를 표시할 수 있습니다. 개인 맞춤 광고는 <a href="https://adssettings.google.com" rel="nofollow">Google 광고 설정</a>에서 해제할 수 있습니다.</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 28일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아도매시장 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
